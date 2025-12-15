@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic>=2.0.0
+alembic
+pandas
+python-dotenv
+google-generativeai
+psycopg2-binary
